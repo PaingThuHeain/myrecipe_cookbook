@@ -1,0 +1,8 @@
+# Course materials stay local because they may contain classroom login details.
+course_notes/
+.env
+.env.*
+!.env.example
+node_modules/
+.dart_tool/
+build/
