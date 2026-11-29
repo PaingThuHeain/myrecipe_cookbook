@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="Browse signature recipes from around the world and keep your own private cookbook.">
+  <title>MyRecipe World Cookbook</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap header">
+    <a class="brand" href="/" aria-label="MyRecipe home">My<span>Recipe</span></a>
+    <nav aria-label="Main navigation">
+      <button id="explore-nav" aria-current="page">Explore</button>
+      <button id="cookbook-nav">My Cookbook</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="explore">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE WORLD COOKBOOK</p>
+        <h1>Good food<br>travels far.</h1>
+        <p>Start with a signature dish, discover where it comes from, and keep the recipes you want to cook.</p>
+        <a class="button accent" href="#recipes">Explore recipes</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pad_Thai_in_Thailand.jpg/960px-Pad_Thai_in_Thailand.jpg" alt="A plate of Pad Thai with lime and bean sprouts">
+        <figcaption><a href="https://commons.wikimedia.org/wiki/File:Pad_Thai_in_Thailand.jpg">Pad Thai, Thailand</a> · Douglas Perkins · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Cropped</figcaption>
+      </figure>
+    </div>
+    <section id="recipes" aria-labelledby="recipes-title">
+      <div class="section-heading">
+        <h2 id="recipes-title">Signature dishes</h2>
+        <p id="recipe-count" aria-live="polite"></p>
+      </div>
+      <div class="filters">
+        <label>Search <input id="query" type="search" placeholder="Dish, country, or ingredient"></label>
+        <button type="button" id="filter-toggle" class="button filter-toggle" aria-controls="filter-options" aria-expanded="false">Filters</button>
+        <div id="filter-options" class="filter-options">
+          <label>Region <select id="region"><option value="">All regions</option></select></label>
+          <label>Country <select id="country"><option value="">All countries</option></select></label>
+          <label>Dish type <select id="type"><option value="">All dish types</option></select></label>
+        </div>
+      </div>
+      <p id="catalog-status" role="status">Loading recipes…</p>
+      <div id="catalog-grid" class="grid"></div>
+      <section id="more-section" hidden>
+        <div class="section-heading"><h2>More from TheMealDB</h2></div>
+        <p id="more-status" role="status"></p>
+        <div id="more-grid" class="grid"></div>
+      </section>
+    </section>
+  </section>
+  <section id="cookbook" hidden aria-labelledby="cookbook-title">
+    <div class="section-heading">
+      <div><h1 id="cookbook-title">My Cookbook</h1><p>Recipes saved here are private to this browser.</p></div>
+      <button type="button" id="new-recipe" class="button accent">Add recipe</button>
+    </div>
+    <p id="cookbook-status" role="status"></p>
+    <div class="grid" id="cookbook-grid"></div>
+  </section>
+</main>
+<footer class="wrap">MyRecipe World Cookbook</footer>
+<dialog id="detail-dialog" aria-labelledby="detail-title">
+  <form method="dialog" class="close-line"><button class="close" aria-label="Close recipe">×</button></form>
+  <div id="detail"></div>
+</dialog>
+<dialog id="edit-dialog" aria-labelledby="edit-title">
+  <form id="editor">
+    <div class="section-heading"><h2 id="edit-title">Add recipe</h2><button class="close" id="close-editor" type="button" aria-label="Close editor">×</button></div>
+    <label>Recipe name <input name="name" required maxlength="120"></label>
+    <div class="fields">
+      <label>Country or cuisine <input name="country" required maxlength="80"></label>
+      <label>Cooking time in minutes <input name="minutes" type="number" min="1" max="1440"></label>
+    </div>
+    <label>Ingredients <textarea name="ingredients" required rows="4" maxlength="4000"></textarea></label>
+    <label>Instructions <textarea name="instructions" required rows="5" maxlength="7000"></textarea></label>
+    <p id="edit-status" role="status"></p>
+    <button type="submit" class="button accent">Save recipe</button>
+  </form>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,1048 @@
+[
+  {
+    "code": "MM",
+    "country": "Myanmar",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Mohinga",
+      "category": "Soups",
+      "cooking_time": 55,
+      "description": "A fragrant fish broth poured over rice noodles.",
+      "ingredients": [
+        "Rice noodles",
+        "White fish",
+        "Lemongrass",
+        "Onion and garlic",
+        "Chickpea flour",
+        "Fish sauce"
+      ],
+      "instructions": [
+        "Simmer the fish with lemongrass until cooked, then flake it.",
+        "Saute onion and garlic, then add the fish and reserved broth.",
+        "Whisk chickpea flour into a little cool water, stir it into the broth, and simmer until thickened.",
+        "Ladle over cooked rice noodles and season to taste."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Mohnga.jpg/960px-Mohnga.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mohnga.jpg",
+      "credit": "Charles Haynes / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "code": "TH",
+    "country": "Thailand",
+    "region": "Asia",
+    "area": "Thai",
+    "dish": {
+      "name": "Pad Thai",
+      "category": "Noodles",
+      "cooking_time": 30,
+      "description": "Tamarind, peanuts, and lime bring sweet, sour, and salty flavors to these stir-fried noodles.",
+      "ingredients": [
+        "Rice noodles",
+        "Shrimp or firm tofu",
+        "Egg",
+        "Tamarind paste",
+        "Fish sauce and sugar",
+        "Bean sprouts, peanuts, and lime"
+      ],
+      "instructions": [
+        "Soften the noodles and combine tamarind, fish sauce, and sugar.",
+        "Stir-fry the shrimp or tofu, then scramble the egg in the same pan.",
+        "Add noodles and sauce and toss until the noodles are tender.",
+        "Serve with sprouts, crushed peanuts, and lime."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pad_Thai_in_Thailand.jpg/960px-Pad_Thai_in_Thailand.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pad_Thai_in_Thailand.jpg",
+      "credit": "Douglas Perkins / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "code": "JP",
+    "country": "Japan",
+    "region": "Asia",
+    "area": "Japanese",
+    "dish": {
+      "name": "Nigiri Sushi",
+      "category": "Rice dishes",
+      "cooking_time": 45,
+      "description": "Hand-shaped sushi rice topped with cooked shrimp.",
+      "ingredients": [
+        "Short-grain rice",
+        "Rice vinegar",
+        "Sugar and salt",
+        "Cooked shrimp",
+        "Soy sauce"
+      ],
+      "instructions": [
+        "Cook and season the rice with rice vinegar, sugar, and salt.",
+        "Split the cooked shrimp lengthwise so it lies flat.",
+        "With damp hands, shape the rice into small ovals.",
+        "Press the shrimp onto the rice and serve with soy sauce."
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Sushi_Nigiri%2C_comida_japonesa.jpg/960px-Sushi_Nigiri%2C_comida_japonesa.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sushi_Nigiri,_comida_japonesa.jpg",
+      "credit": "Juan Emilio Prades Bel / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "IN",
+    "country": "India",
+    "region": "Asia",
+    "area": "Indian",
+    "dish": {
+      "name": "Dal Tadka",
+      "category": "Stews",
+      "cooking_time": 35,
+      "description": "Tender lentils finished with sizzling cumin, garlic, and chili.",
+      "ingredients": [
+        "Split yellow lentils",
+        "Turmeric",
+        "Tomato",
+        "Ghee or oil",
+        "Cumin seeds",
+        "Garlic and dried chili"
+      ],
+      "instructions": [
+        "Rinse the lentils and simmer them with turmeric and tomato until soft.",
+        "Heat the ghee in a small pan and add cumin, garlic, and chili.",
+        "Pour the fragrant tempering over the lentils and serve with rice."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dal_Tadka.jpg/960px-Dal_Tadka.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dal_Tadka.jpg",
+      "credit": "Monali.mishra / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "IT",
+    "country": "Italy",
+    "region": "Europe",
+    "area": "Italian",
+    "dish": {
+      "name": "Spaghetti al Pomodoro",
+      "category": "Noodles",
+      "cooking_time": 30,
+      "description": "Spaghetti tossed in a simple tomato and basil sauce.",
+      "ingredients": [
+        "Spaghetti",
+        "Tomatoes",
+        "Olive oil",
+        "Garlic",
+        "Fresh basil",
+        "Salt"
+      ],
+      "instructions": [
+        "Cook the spaghetti in salted water and reserve some pasta water.",
+        "Soften the garlic in olive oil, then simmer it with tomatoes.",
+        "Toss the spaghetti with sauce and a splash of pasta water. Finish with basil."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/SPAGHETTI_IN_TOMATO_SAUCE.jpg/960px-SPAGHETTI_IN_TOMATO_SAUCE.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SPAGHETTI_IN_TOMATO_SAUCE.jpg",
+      "credit": "Rishabhm9 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "MA",
+    "country": "Morocco",
+    "region": "Africa",
+    "area": "Moroccan",
+    "dish": {
+      "name": "Chicken Tagine",
+      "category": "Stews",
+      "cooking_time": 65,
+      "description": "A slow simmer brings together chicken, warm spices, olives, and lemon.",
+      "ingredients": [
+        "Chicken thighs",
+        "Onion and garlic",
+        "Ginger and turmeric",
+        "Cumin",
+        "Green olives",
+        "Preserved lemon"
+      ],
+      "instructions": [
+        "Brown the chicken, then soften sliced onion and garlic with the spices.",
+        "Add a little water, cover, and simmer until the chicken is cooked through.",
+        "Stir in olives and preserved lemon near the end. Serve with bread."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chicken_Veg_Tagine_Rabat_Nov25_A7CR_08908.jpg/960px-Chicken_Veg_Tagine_Rabat_Nov25_A7CR_08908.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Veg_Tagine_Rabat_Nov25_A7CR_08908.jpg",
+      "credit": "Timothy A. Gonsalves / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "MX",
+    "country": "Mexico",
+    "region": "North America",
+    "area": "Mexican",
+    "dish": {
+      "name": "Tacos al Pastor",
+      "category": "Street food",
+      "cooking_time": 45,
+      "description": "Spiced pork and pineapple tucked into warm corn tortillas.",
+      "ingredients": [
+        "Thin-sliced pork",
+        "Dried chili and achiote",
+        "Pineapple",
+        "Vinegar and garlic",
+        "Corn tortillas",
+        "Onion, cilantro, and lime"
+      ],
+      "instructions": [
+        "Blend softened chili with achiote, vinegar, and garlic to make a marinade.",
+        "Coat the pork, then cook it in a hot skillet until cooked through. Char the pineapple separately.",
+        "Chop the pork and pile it onto warm tortillas with pineapple, onion, cilantro, and lime."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/01_Tacos_al_Pastor.jpg/960px-01_Tacos_al_Pastor.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Tacos_al_Pastor.jpg",
+      "credit": "William Neuheisel / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "CA",
+    "country": "Canada",
+    "region": "North America",
+    "area": "Canadian",
+    "dish": {
+      "name": "Poutine",
+      "category": "Street food",
+      "cooking_time": 30,
+      "description": "Hot fries topped with cheese curds and warm gravy.",
+      "ingredients": [
+        "Fries",
+        "Fresh cheese curds",
+        "Beef or vegetable stock",
+        "Butter",
+        "Flour"
+      ],
+      "instructions": [
+        "Cook the fries until crisp.",
+        "Stir flour into melted butter, then whisk in stock and simmer the gravy until thick enough to coat a spoon.",
+        "Scatter cheese curds over the hot fries and spoon the warm gravy on top."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/La_Banquise_Poutine.jpg/960px-La_Banquise_Poutine.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_Banquise_Poutine.jpg",
+      "credit": "Yuri Long / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "BR",
+    "country": "Brazil",
+    "region": "South America",
+    "area": null,
+    "dish": {
+      "name": "Feijoada",
+      "category": "Stews",
+      "cooking_time": 90,
+      "description": "Black beans and smoked meat make a rich stew served with rice and orange.",
+      "ingredients": [
+        "Cooked black beans",
+        "Smoked sausage",
+        "Pork shoulder",
+        "Onion and garlic",
+        "Bay leaf",
+        "Rice and orange"
+      ],
+      "instructions": [
+        "Brown the pork and sausage, then cook the onion and garlic in the same pot.",
+        "Add cooked beans, water, and bay leaf. Simmer until the pork is tender.",
+        "Mash some beans to thicken the stew. Serve with rice and orange slices."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Feijoada.JPG/960px-Feijoada.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feijoada.JPG",
+      "credit": "Chris.urs-o / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "code": "PE",
+    "country": "Peru",
+    "region": "South America",
+    "area": null,
+    "dish": {
+      "name": "Ceviche-Style Fish",
+      "category": "Seafood",
+      "cooking_time": 25,
+      "description": "A cooked-fish variation with a bright lime dressing, onion, and chili.",
+      "ingredients": [
+        "White fish",
+        "Limes",
+        "Red onion",
+        "Chili",
+        "Cilantro",
+        "Sweet potato or corn"
+      ],
+      "instructions": [
+        "Gently poach the fish until cooked through, then cool it and cut it into bite-size pieces.",
+        "Toss the fish with lime juice, thinly sliced onion, chili, and cilantro.",
+        "Serve chilled with cooked sweet potato or corn."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ceviche_Per%C3%BA.jpg/960px-Ceviche_Per%C3%BA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceviche_Per%C3%BA.jpg",
+      "credit": "Gatodemichi / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "MM",
+    "country": "Myanmar",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Myanmar Chicken Curry",
+      "category": "Stews",
+      "cooking_time": 45,
+      "description": "Chicken simmered with a fragrant onion, ginger, and turmeric base.",
+      "ingredients": [
+        "500 g boneless chicken thighs",
+        "2 onions, finely chopped",
+        "3 garlic cloves",
+        "1 tbsp grated ginger",
+        "1 tsp turmeric",
+        "1 tsp paprika",
+        "1 tbsp fish sauce",
+        "2 tbsp oil"
+      ],
+      "instructions": [
+        "Mix chicken with turmeric, paprika, and fish sauce.",
+        "Cook onions in oil until golden, then add garlic and ginger.",
+        "Brown the chicken in the onion mixture. Add 180 ml water and simmer until cooked through and the sauce thickens."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The_Chicken_curry.jpg/960px-The_Chicken_curry.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Chicken_curry.jpg",
+      "credit": "Srivastava Mudit / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "MM",
+    "country": "Myanmar",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Myanmar Tea Leaf Salad",
+      "category": "Salads",
+      "cooking_time": 20,
+      "description": "Fermented tea leaves, crunchy beans, and lime tossed with cabbage and tomato.",
+      "ingredients": [
+        "3 tbsp prepared fermented tea leaves",
+        "2 cups shredded cabbage",
+        "1 tomato, diced",
+        "3 tbsp roasted peanuts",
+        "3 tbsp crispy fried split peas",
+        "1 lime",
+        "1 tbsp oil"
+      ],
+      "instructions": [
+        "Chop the tea leaves if needed and toss them with cabbage and tomato.",
+        "Add lime juice and oil, then taste and adjust the dressing.",
+        "Fold in peanuts and crispy split peas just before serving."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Laphet_thoke.JPG/960px-Laphet_thoke.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laphet_thoke.JPG",
+      "credit": "Wagaung / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "code": "TH",
+    "country": "Thailand",
+    "region": "Asia",
+    "area": "Thai",
+    "dish": {
+      "name": "Tom Yum Goong",
+      "category": "Soups",
+      "cooking_time": 30,
+      "description": "A hot and sour shrimp soup with fragrant lemongrass and lime.",
+      "ingredients": [
+        "350 g peeled shrimp",
+        "750 ml stock",
+        "2 lemongrass stalks",
+        "4 galangal slices",
+        "4 makrut lime leaves",
+        "150 g mushrooms",
+        "2 tbsp fish sauce",
+        "2 tbsp lime juice",
+        "Chili to taste"
+      ],
+      "instructions": [
+        "Bruise the lemongrass and simmer it in the stock with galangal and lime leaves for 10 minutes.",
+        "Add mushrooms and shrimp. Simmer until the shrimp are cooked through.",
+        "Remove from the heat and season with fish sauce, lime juice, and chili."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tom_Yung_Goong.jpg/960px-Tom_Yung_Goong.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Yung_Goong.jpg",
+      "credit": "Arnaud 25 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "TH",
+    "country": "Thailand",
+    "region": "Asia",
+    "area": "Thai",
+    "dish": {
+      "name": "Mango Sticky Rice",
+      "category": "Desserts",
+      "cooking_time": 45,
+      "description": "Sweet coconut sticky rice served with slices of ripe mango.",
+      "ingredients": [
+        "200 g glutinous rice, soaked at least 4 hours",
+        "240 ml coconut milk",
+        "3 tbsp sugar",
+        "1/2 tsp salt",
+        "2 ripe mangoes"
+      ],
+      "instructions": [
+        "Drain the soaked rice and steam until tender.",
+        "Warm coconut milk with sugar and salt. Stir two thirds into the hot rice and let it absorb.",
+        "Slice the mangoes and serve alongside the rice with the remaining coconut sauce."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mango_sticky_rice_served_in_Thailand.jpg/960px-Mango_sticky_rice_served_in_Thailand.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mango_sticky_rice_served_in_Thailand.jpg",
+      "credit": "Arthur Taksin / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "code": "VN",
+    "country": "Vietnam",
+    "region": "Asia",
+    "area": "Vietnamese",
+    "dish": {
+      "name": "Beef Pho",
+      "category": "Soups",
+      "cooking_time": 50,
+      "description": "Rice noodles and beef in a warm broth scented with ginger and star anise.",
+      "ingredients": [
+        "1 litre beef stock",
+        "1 onion, halved",
+        "1 piece ginger",
+        "2 star anise",
+        "1 cinnamon stick",
+        "250 g rice noodles",
+        "250 g thinly sliced beef",
+        "1 tbsp fish sauce",
+        "Basil, lime, and bean sprouts"
+      ],
+      "instructions": [
+        "Char the onion and ginger in a dry pan. Add them to the stock with star anise and cinnamon, then simmer for 30 minutes.",
+        "Strain the broth and season with fish sauce. Cook and drain the noodles separately.",
+        "Simmer the sliced beef in the broth until cooked to your preference. Ladle over the noodles and serve with the garnishes."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Two_bowls_of_ph%E1%BB%9F_b%C3%B2_with_various_toppings.jpg/960px-Two_bowls_of_ph%E1%BB%9F_b%C3%B2_with_various_toppings.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Two_bowls_of_ph%E1%BB%9F_b%C3%B2_with_various_toppings.jpg",
+      "credit": "GiveMeMollusks / Wikimedia Commons",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "code": "KR",
+    "country": "South Korea",
+    "region": "Asia",
+    "area": "Korean",
+    "dish": {
+      "name": "Bibimbap",
+      "category": "Rice dishes",
+      "cooking_time": 40,
+      "description": "A rice bowl topped with seasoned vegetables, egg, and gochujang.",
+      "ingredients": [
+        "2 bowls steamed rice",
+        "1 carrot, julienned",
+        "1 zucchini, julienned",
+        "150 g spinach",
+        "100 g bean sprouts",
+        "2 eggs",
+        "2 tbsp gochujang",
+        "1 tbsp sesame oil"
+      ],
+      "instructions": [
+        "Cook the carrot and zucchini separately in a little oil. Blanch the spinach and bean sprouts and drain well.",
+        "Divide the rice into bowls and arrange the vegetables on top.",
+        "Fry the eggs and place one on each bowl. Mix gochujang and sesame oil and serve at the table."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Korean_Bibimbap.jpg/960px-Korean_Bibimbap.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Bibimbap.jpg",
+      "credit": "Shene81 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  {
+    "code": "ID",
+    "country": "Indonesia",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Nasi Goreng",
+      "category": "Rice dishes",
+      "cooking_time": 25,
+      "description": "Indonesian fried rice seasoned with sweet soy sauce and served with egg.",
+      "ingredients": [
+        "350 g chilled cooked rice",
+        "2 shallots",
+        "2 garlic cloves",
+        "1 red chili",
+        "2 tbsp kecap manis",
+        "1 tbsp soy sauce",
+        "2 eggs",
+        "Cucumber slices"
+      ],
+      "instructions": [
+        "Fry chopped shallot, garlic, and chili until fragrant.",
+        "Add the cold rice and stir-fry until heated through. Toss with kecap manis and soy sauce.",
+        "Fry an egg for each serving and plate with sliced cucumber."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Nasi_Goreng%2C_Fried_Rice.jpg/960px-Nasi_Goreng%2C_Fried_Rice.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng,_Fried_Rice.jpg",
+      "credit": "JoeCh8 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "MY",
+    "country": "Malaysia",
+    "region": "Asia",
+    "area": "Malaysian",
+    "dish": {
+      "name": "Nasi Lemak",
+      "category": "Rice dishes",
+      "cooking_time": 45,
+      "description": "Coconut rice served with sambal, egg, cucumber, anchovies, and peanuts.",
+      "ingredients": [
+        "200 g jasmine rice",
+        "200 ml coconut milk",
+        "150 ml water",
+        "1 pandan leaf, optional",
+        "2 eggs",
+        "2 tbsp sambal",
+        "Cucumber",
+        "Roasted peanuts and crispy anchovies"
+      ],
+      "instructions": [
+        "Rinse the rice and cook it with coconut milk, water, a pinch of salt, and pandan.",
+        "Boil the eggs, then peel and halve them. Slice the cucumber.",
+        "Serve the coconut rice with sambal, egg, cucumber, peanuts, and anchovies."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Malaysian_Nasi_Lemak.jpg/960px-Malaysian_Nasi_Lemak.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Malaysian_Nasi_Lemak.jpg",
+      "credit": "Foodi-elaine / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "SG",
+    "country": "Singapore",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Hainanese Chicken Rice",
+      "category": "Rice dishes",
+      "cooking_time": 65,
+      "description": "Poached chicken with fragrant rice and a ginger dipping sauce.",
+      "ingredients": [
+        "500 g chicken thighs",
+        "200 g jasmine rice",
+        "900 ml chicken stock or water",
+        "4 ginger slices",
+        "3 garlic cloves",
+        "2 scallions",
+        "1 tbsp oil",
+        "Cucumber and chili sauce"
+      ],
+      "instructions": [
+        "Poach chicken with ginger and scallions until cooked through. Reserve the cooking liquid.",
+        "Saute chopped garlic in oil, add the rinsed rice, and cook it using the reserved liquid.",
+        "Slice the chicken and serve it with rice, cucumber, chili sauce, and a little warm broth."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Singapore_style_Hainanese_Chicken_Rice_from_Sing_La.jpg/960px-Singapore_style_Hainanese_Chicken_Rice_from_Sing_La.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_style_Hainanese_Chicken_Rice_from_Sing_La.jpg",
+      "credit": "Peachyeung316 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "PH",
+    "country": "Philippines",
+    "region": "Asia",
+    "area": "Filipino",
+    "dish": {
+      "name": "Chicken Adobo",
+      "category": "Stews",
+      "cooking_time": 45,
+      "description": "Chicken braised with vinegar, soy sauce, garlic, and bay leaves.",
+      "ingredients": [
+        "600 g chicken thighs",
+        "60 ml cane vinegar or white vinegar",
+        "60 ml soy sauce",
+        "5 garlic cloves",
+        "2 bay leaves",
+        "1 tsp black peppercorns",
+        "120 ml water"
+      ],
+      "instructions": [
+        "Brown the chicken in a heavy pan. Add crushed garlic, soy sauce, vinegar, water, bay leaves, and peppercorns.",
+        "Bring to a simmer, cover, and cook until the chicken is cooked through and tender.",
+        "Uncover and reduce the sauce until it lightly coats the chicken. Serve with rice."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Adobo_Philippine.jpg/960px-Adobo_Philippine.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adobo_Philippine.jpg",
+      "credit": "梅津拓哉 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "JP",
+    "country": "Japan",
+    "region": "Asia",
+    "area": "Japanese",
+    "dish": {
+      "name": "Japanese Curry Rice",
+      "category": "Stews",
+      "cooking_time": 45,
+      "description": "A mild, thick curry with potatoes, carrots, and a side of rice.",
+      "ingredients": [
+        "350 g chicken or beef",
+        "2 potatoes",
+        "1 carrot",
+        "1 onion",
+        "650 ml water or stock",
+        "Japanese curry roux for four servings",
+        "Cooked rice"
+      ],
+      "instructions": [
+        "Brown the meat and soften sliced onion in a pot.",
+        "Add chopped potato, carrot, and water. Simmer until the meat is cooked and vegetables are tender.",
+        "Stir in the curry roux until dissolved, simmer until thick, and spoon over rice."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Japanese_curry_rice.jpg/960px-Japanese_curry_rice.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_curry_rice.jpg",
+      "credit": "Donghun Kim / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "IN",
+    "country": "India",
+    "region": "Asia",
+    "area": "Indian",
+    "dish": {
+      "name": "Chana Masala",
+      "category": "Stews",
+      "cooking_time": 35,
+      "description": "Chickpeas simmered with tomatoes, cumin, and garam masala.",
+      "ingredients": [
+        "2 cans chickpeas, drained",
+        "1 onion",
+        "2 tomatoes or 1 can chopped tomatoes",
+        "2 garlic cloves",
+        "1 tbsp grated ginger",
+        "1 tsp cumin",
+        "1 tsp garam masala",
+        "Lemon and cilantro"
+      ],
+      "instructions": [
+        "Soften chopped onion, garlic, and ginger in oil. Stir in cumin and garam masala.",
+        "Add tomatoes and simmer until thick. Stir in chickpeas and a splash of water.",
+        "Simmer for 15 minutes, then finish with lemon and cilantro."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chana-masala.jpg/960px-Chana-masala.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chana-masala.jpg",
+      "credit": "Yugaljoshi / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "PK",
+    "country": "Pakistan",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Chana Chaat",
+      "category": "Salads",
+      "cooking_time": 20,
+      "description": "A tangy chickpea snack with potatoes, fresh herbs, and tamarind.",
+      "ingredients": [
+        "1 can chickpeas, drained",
+        "1 cooked potato",
+        "1 small red onion",
+        "1 tomato",
+        "2 tbsp tamarind chutney",
+        "1 tsp chaat masala",
+        "Lemon and cilantro"
+      ],
+      "instructions": [
+        "Dice the cooked potato, onion, and tomato and place them in a bowl with the chickpeas.",
+        "Toss with tamarind chutney, chaat masala, and lemon juice.",
+        "Finish with chopped cilantro and serve."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chana_Chaat.jpg/330px-Chana_Chaat.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chana_Chaat.jpg",
+      "credit": "Rashmiwalia85 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "LK",
+    "country": "Sri Lanka",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Kottu Roti",
+      "category": "Street food",
+      "cooking_time": 30,
+      "description": "Shredded flatbread stir-fried with vegetables, eggs, and curry gravy.",
+      "ingredients": [
+        "4 cooked parathas or rotis",
+        "2 eggs",
+        "1 carrot, shredded",
+        "1 cup sliced cabbage",
+        "1 onion",
+        "2 garlic cloves",
+        "1 tsp curry powder",
+        "120 ml curry gravy"
+      ],
+      "instructions": [
+        "Slice the flatbreads into thin strips. Saute chopped onion and garlic with curry powder.",
+        "Add cabbage and carrot. Push the vegetables aside and scramble the eggs in the same pan.",
+        "Add the flatbread and curry gravy, then toss until hot and evenly coated."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kottu_Roti.jpg/960px-Kottu_Roti.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kottu_Roti.jpg",
+      "credit": "Chamal N / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "code": "IT",
+    "country": "Italy",
+    "region": "Europe",
+    "area": "Italian",
+    "dish": {
+      "name": "Mushroom Risotto",
+      "category": "Rice dishes",
+      "cooking_time": 40,
+      "description": "Creamy Arborio rice with browned mushrooms and Parmesan.",
+      "ingredients": [
+        "200 g Arborio rice",
+        "250 g mushrooms",
+        "1 small onion",
+        "750 ml warm stock",
+        "40 g Parmesan",
+        "2 tbsp butter",
+        "1 tbsp olive oil"
+      ],
+      "instructions": [
+        "Brown the sliced mushrooms in olive oil and set them aside.",
+        "Soften chopped onion in butter, stir in rice, then add warm stock one ladle at a time.",
+        "When the rice is tender with a slight bite, fold in mushrooms and Parmesan."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mushroom_Risotto_%284790041234%29.jpg/960px-Mushroom_Risotto_%284790041234%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mushroom_Risotto_(4790041234).jpg",
+      "credit": "Katrin Gilger / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "code": "ES",
+    "country": "Spain",
+    "region": "Europe",
+    "area": "Spanish",
+    "dish": {
+      "name": "Patatas Bravas",
+      "category": "Street food",
+      "cooking_time": 40,
+      "description": "Crisp potatoes with a smoky, spicy tomato sauce.",
+      "ingredients": [
+        "600 g potatoes",
+        "2 tbsp olive oil",
+        "150 ml crushed tomatoes",
+        "1 garlic clove",
+        "1 tsp smoked paprika",
+        "Cayenne and salt to taste"
+      ],
+      "instructions": [
+        "Cut the potatoes into bite-size cubes, toss with oil and salt, and roast at 220°C until crisp.",
+        "Cook garlic, smoked paprika, and cayenne briefly in oil, then add tomatoes.",
+        "Simmer until the sauce thickens and spoon it over the hot potatoes."
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Patatas_bravas.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Patatas_bravas.jpg",
+      "credit": "Alpha / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "code": "GR",
+    "country": "Greece",
+    "region": "Europe",
+    "area": "Greek",
+    "dish": {
+      "name": "Greek Salad",
+      "category": "Salads",
+      "cooking_time": 15,
+      "description": "Tomatoes, cucumber, olives, and feta with oregano and olive oil.",
+      "ingredients": [
+        "3 ripe tomatoes",
+        "1 cucumber",
+        "1/2 red onion",
+        "100 g feta",
+        "Handful of Kalamata olives",
+        "3 tbsp olive oil",
+        "1 tsp dried oregano"
+      ],
+      "instructions": [
+        "Cut the tomatoes and cucumber into chunks and thinly slice the onion.",
+        "Toss the vegetables with olives and olive oil.",
+        "Place the feta on top and sprinkle with oregano."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Greek_Salad.jpg/500px-Greek_Salad.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Greek_Salad.jpg",
+      "credit": "Wikimedia Commons contributor (unlisted)",
+      "license": "https://creativecommons.org/licenses/by/2.5/"
+    }
+  },
+  {
+    "code": "FR",
+    "country": "France",
+    "region": "Europe",
+    "area": "French",
+    "dish": {
+      "name": "Ratatouille",
+      "category": "Stews",
+      "cooking_time": 50,
+      "description": "A slow-cooked vegetable stew with aubergine, zucchini, peppers, and tomatoes.",
+      "ingredients": [
+        "1 aubergine",
+        "1 zucchini",
+        "1 bell pepper",
+        "1 onion",
+        "3 tomatoes",
+        "3 garlic cloves",
+        "Olive oil and thyme"
+      ],
+      "instructions": [
+        "Dice the vegetables. Brown the aubergine and zucchini separately in olive oil.",
+        "Soften onion, pepper, and garlic, then add chopped tomatoes and thyme.",
+        "Return the aubergine and zucchini to the pan and simmer gently until all the vegetables are tender."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ratatouille.JPG/960px-Ratatouille.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ratatouille.JPG",
+      "credit": "Babsy / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  {
+    "code": "DE",
+    "country": "Germany",
+    "region": "Europe",
+    "area": null,
+    "dish": {
+      "name": "German Potato Salad",
+      "category": "Salads",
+      "cooking_time": 35,
+      "description": "Warm potatoes dressed with broth, vinegar, mustard, and onion.",
+      "ingredients": [
+        "600 g waxy potatoes",
+        "1 small onion",
+        "120 ml warm stock",
+        "2 tbsp vinegar",
+        "1 tsp mustard",
+        "2 tbsp oil",
+        "Chives"
+      ],
+      "instructions": [
+        "Boil the potatoes until tender, then peel and slice them while warm.",
+        "Whisk warm stock with chopped onion, vinegar, mustard, and oil.",
+        "Pour over the potatoes, toss gently, and rest for 10 minutes before adding chives."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/German_potato_salad_1.jpg/330px-German_potato_salad_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:German_potato_salad_1.jpg",
+      "credit": "Wheeler Cowperthwaite / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "GB",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "area": "British",
+    "dish": {
+      "name": "Welsh Rarebit",
+      "category": "Street food",
+      "cooking_time": 20,
+      "description": "Toast topped with a hot cheddar and mustard sauce.",
+      "ingredients": [
+        "4 slices sturdy bread",
+        "150 g mature cheddar",
+        "20 g butter",
+        "1 tbsp flour",
+        "100 ml milk",
+        "1 tsp mustard",
+        "1 tsp Worcestershire sauce"
+      ],
+      "instructions": [
+        "Toast the bread. Melt butter, stir in flour, then whisk in milk until smooth.",
+        "Add grated cheddar, mustard, and Worcestershire sauce. Stir until the cheese melts.",
+        "Spread the sauce over the toast and broil briefly until bubbling."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Welsh_Rarebit.jpg/960px-Welsh_Rarebit.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Welsh_Rarebit.jpg",
+      "credit": "stef yau / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "US",
+    "country": "United States",
+    "region": "North America",
+    "area": "American",
+    "dish": {
+      "name": "Macaroni and Cheese",
+      "category": "Noodles",
+      "cooking_time": 35,
+      "description": "Elbow macaroni in a creamy cheddar sauce with a crisp topping.",
+      "ingredients": [
+        "250 g elbow macaroni",
+        "25 g butter",
+        "25 g flour",
+        "400 ml milk",
+        "200 g cheddar",
+        "40 g breadcrumbs"
+      ],
+      "instructions": [
+        "Cook and drain the macaroni. Melt butter and stir in flour, then whisk in milk to make a smooth sauce.",
+        "Stir in grated cheddar and fold in the macaroni.",
+        "Transfer to a baking dish, top with breadcrumbs, and bake at 200°C until golden."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mac_and_cheese_20250105_115856.jpg/960px-Mac_and_cheese_20250105_115856.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mac_and_cheese_20250105_115856.jpg",
+      "credit": "Wiki Farazi / Wikimedia Commons",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "code": "EG",
+    "country": "Egypt",
+    "region": "Africa",
+    "area": "Egyptian",
+    "dish": {
+      "name": "Koshari",
+      "category": "Rice dishes",
+      "cooking_time": 50,
+      "description": "Rice, lentils, and pasta with spiced tomato sauce and crisp onions.",
+      "ingredients": [
+        "150 g rice",
+        "120 g brown lentils",
+        "150 g short pasta",
+        "1 can chickpeas",
+        "400 g crushed tomatoes",
+        "2 onions",
+        "2 garlic cloves",
+        "Cumin and vinegar"
+      ],
+      "instructions": [
+        "Cook the rice, lentils, and pasta separately until tender. Warm the chickpeas.",
+        "Fry thinly sliced onions until crisp. Simmer the tomatoes with garlic, cumin, and a splash of vinegar.",
+        "Layer rice, lentils, and pasta, then top with chickpeas, tomato sauce, and fried onions."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Koshari.jpg/250px-Koshari.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koshari.jpg",
+      "credit": "Youmna9115 / Wikimedia Commons",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "code": "NG",
+    "country": "Nigeria",
+    "region": "Africa",
+    "area": null,
+    "dish": {
+      "name": "Jollof Rice",
+      "category": "Rice dishes",
+      "cooking_time": 55,
+      "description": "Long-grain rice cooked in a rich tomato and pepper base.",
+      "ingredients": [
+        "300 g long-grain rice",
+        "3 tomatoes",
+        "1 red bell pepper",
+        "1 onion",
+        "2 tbsp tomato paste",
+        "450 ml stock",
+        "Thyme, curry powder, and chili"
+      ],
+      "instructions": [
+        "Blend tomatoes, pepper, and half the onion. Fry the remaining sliced onion with tomato paste and spices.",
+        "Add the blended vegetables and cook down until thick. Stir in rinsed rice and stock.",
+        "Cover and simmer gently until the rice is tender. Rest for 5 minutes before fluffing."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nigerian_jollof_rice.jpg/960px-Nigerian_jollof_rice.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nigerian_jollof_rice.jpg",
+      "credit": "Halima Waziri / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "KE",
+    "country": "Kenya",
+    "region": "Africa",
+    "area": "Kenyan",
+    "dish": {
+      "name": "Sukuma Wiki",
+      "category": "Side dishes",
+      "cooking_time": 20,
+      "description": "Shredded leafy greens quickly cooked with onion and tomato.",
+      "ingredients": [
+        "400 g collard greens or kale",
+        "1 onion",
+        "2 tomatoes",
+        "1 tbsp oil",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Wash the greens, remove tough stems, and slice them thinly.",
+        "Cook chopped onion in oil until soft, then add tomatoes and cook until they break down.",
+        "Stir in the greens, cover briefly until tender, and season. Serve with ugali or rice."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sukuma_wiki.jpg/500px-Sukuma_wiki.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sukuma_wiki.jpg",
+      "credit": "Nana Pearls / Wikimedia Commons",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "code": "AU",
+    "country": "Australia",
+    "region": "Oceania",
+    "area": null,
+    "dish": {
+      "name": "Lamingtons",
+      "category": "Desserts",
+      "cooking_time": 45,
+      "description": "Sponge cake squares dipped in chocolate icing and rolled in coconut.",
+      "ingredients": [
+        "1 baked plain sponge cake",
+        "250 g icing sugar",
+        "3 tbsp cocoa powder",
+        "30 g melted butter",
+        "100 ml milk",
+        "180 g desiccated coconut"
+      ],
+      "instructions": [
+        "Cut the cooled sponge into squares. Whisk icing sugar, cocoa, butter, and milk into a smooth glaze.",
+        "Dip each square briefly in chocolate glaze, then roll it in coconut.",
+        "Set the coated squares on a wire rack until the glaze firms."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Lamingtons.jpg/960px-Lamingtons.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lamingtons.jpg",
+      "credit": "jules / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
+]

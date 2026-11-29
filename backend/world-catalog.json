@@ -1,0 +1,293 @@
+[
+  {
+    "code": "MM",
+    "country": "Myanmar",
+    "region": "Asia",
+    "area": null,
+    "dish": {
+      "name": "Mohinga",
+      "category": "Soups",
+      "cooking_time": 55,
+      "description": "A fragrant fish broth poured over rice noodles.",
+      "ingredients": [
+        "Rice noodles",
+        "White fish",
+        "Lemongrass",
+        "Onion and garlic",
+        "Chickpea flour",
+        "Fish sauce"
+      ],
+      "instructions": [
+        "Simmer the fish with lemongrass until cooked, then flake it.",
+        "Saute onion and garlic, then add the fish and reserved broth.",
+        "Whisk chickpea flour into a little cool water, stir it into the broth, and simmer until thickened.",
+        "Ladle over cooked rice noodles and season to taste."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Mohnga.jpg/960px-Mohnga.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mohnga.jpg",
+      "credit": "Charles Haynes / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "code": "TH",
+    "country": "Thailand",
+    "region": "Asia",
+    "area": "Thai",
+    "dish": {
+      "name": "Pad Thai",
+      "category": "Noodles",
+      "cooking_time": 30,
+      "description": "Tamarind, peanuts, and lime bring sweet, sour, and salty flavors to these stir-fried noodles.",
+      "ingredients": [
+        "Rice noodles",
+        "Shrimp or firm tofu",
+        "Egg",
+        "Tamarind paste",
+        "Fish sauce and sugar",
+        "Bean sprouts, peanuts, and lime"
+      ],
+      "instructions": [
+        "Soften the noodles and combine tamarind, fish sauce, and sugar.",
+        "Stir-fry the shrimp or tofu, then scramble the egg in the same pan.",
+        "Add noodles and sauce and toss until the noodles are tender.",
+        "Serve with sprouts, crushed peanuts, and lime."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pad_Thai_in_Thailand.jpg/960px-Pad_Thai_in_Thailand.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pad_Thai_in_Thailand.jpg",
+      "credit": "Douglas Perkins / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "code": "JP",
+    "country": "Japan",
+    "region": "Asia",
+    "area": "Japanese",
+    "dish": {
+      "name": "Nigiri Sushi",
+      "category": "Rice dishes",
+      "cooking_time": 45,
+      "description": "Hand-shaped sushi rice topped with cooked shrimp.",
+      "ingredients": [
+        "Short-grain rice",
+        "Rice vinegar",
+        "Sugar and salt",
+        "Cooked shrimp",
+        "Soy sauce"
+      ],
+      "instructions": [
+        "Cook and season the rice with rice vinegar, sugar, and salt.",
+        "Split the cooked shrimp lengthwise so it lies flat.",
+        "With damp hands, shape the rice into small ovals.",
+        "Press the shrimp onto the rice and serve with soy sauce."
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Sushi_Nigiri%2C_comida_japonesa.jpg/960px-Sushi_Nigiri%2C_comida_japonesa.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sushi_Nigiri,_comida_japonesa.jpg",
+      "credit": "Juan Emilio Prades Bel / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "IN",
+    "country": "India",
+    "region": "Asia",
+    "area": "Indian",
+    "dish": {
+      "name": "Dal Tadka",
+      "category": "Stews",
+      "cooking_time": 35,
+      "description": "Tender lentils finished with sizzling cumin, garlic, and chili.",
+      "ingredients": [
+        "Split yellow lentils",
+        "Turmeric",
+        "Tomato",
+        "Ghee or oil",
+        "Cumin seeds",
+        "Garlic and dried chili"
+      ],
+      "instructions": [
+        "Rinse the lentils and simmer them with turmeric and tomato until soft.",
+        "Heat the ghee in a small pan and add cumin, garlic, and chili.",
+        "Pour the fragrant tempering over the lentils and serve with rice."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dal_Tadka.jpg/960px-Dal_Tadka.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dal_Tadka.jpg",
+      "credit": "Monali.mishra / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "IT",
+    "country": "Italy",
+    "region": "Europe",
+    "area": "Italian",
+    "dish": {
+      "name": "Spaghetti al Pomodoro",
+      "category": "Noodles",
+      "cooking_time": 30,
+      "description": "Spaghetti tossed in a simple tomato and basil sauce.",
+      "ingredients": [
+        "Spaghetti",
+        "Tomatoes",
+        "Olive oil",
+        "Garlic",
+        "Fresh basil",
+        "Salt"
+      ],
+      "instructions": [
+        "Cook the spaghetti in salted water and reserve some pasta water.",
+        "Soften the garlic in olive oil, then simmer it with tomatoes.",
+        "Toss the spaghetti with sauce and a splash of pasta water. Finish with basil."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/SPAGHETTI_IN_TOMATO_SAUCE.jpg/960px-SPAGHETTI_IN_TOMATO_SAUCE.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SPAGHETTI_IN_TOMATO_SAUCE.jpg",
+      "credit": "Rishabhm9 / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "MA",
+    "country": "Morocco",
+    "region": "Africa",
+    "area": "Moroccan",
+    "dish": {
+      "name": "Chicken Tagine",
+      "category": "Stews",
+      "cooking_time": 65,
+      "description": "A slow simmer brings together chicken, warm spices, olives, and lemon.",
+      "ingredients": [
+        "Chicken thighs",
+        "Onion and garlic",
+        "Ginger and turmeric",
+        "Cumin",
+        "Green olives",
+        "Preserved lemon"
+      ],
+      "instructions": [
+        "Brown the chicken, then soften sliced onion and garlic with the spices.",
+        "Add a little water, cover, and simmer until the chicken is cooked through.",
+        "Stir in olives and preserved lemon near the end. Serve with bread."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chicken_Veg_Tagine_Rabat_Nov25_A7CR_08908.jpg/960px-Chicken_Veg_Tagine_Rabat_Nov25_A7CR_08908.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Veg_Tagine_Rabat_Nov25_A7CR_08908.jpg",
+      "credit": "Timothy A. Gonsalves / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "code": "MX",
+    "country": "Mexico",
+    "region": "North America",
+    "area": "Mexican",
+    "dish": {
+      "name": "Tacos al Pastor",
+      "category": "Street food",
+      "cooking_time": 45,
+      "description": "Spiced pork and pineapple tucked into warm corn tortillas.",
+      "ingredients": [
+        "Thin-sliced pork",
+        "Dried chili and achiote",
+        "Pineapple",
+        "Vinegar and garlic",
+        "Corn tortillas",
+        "Onion, cilantro, and lime"
+      ],
+      "instructions": [
+        "Blend softened chili with achiote, vinegar, and garlic to make a marinade.",
+        "Coat the pork, then cook it in a hot skillet until cooked through. Char the pineapple separately.",
+        "Chop the pork and pile it onto warm tortillas with pineapple, onion, cilantro, and lime."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/01_Tacos_al_Pastor.jpg/960px-01_Tacos_al_Pastor.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Tacos_al_Pastor.jpg",
+      "credit": "William Neuheisel / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "CA",
+    "country": "Canada",
+    "region": "North America",
+    "area": "Canadian",
+    "dish": {
+      "name": "Poutine",
+      "category": "Street food",
+      "cooking_time": 30,
+      "description": "Hot fries topped with cheese curds and warm gravy.",
+      "ingredients": [
+        "Fries",
+        "Fresh cheese curds",
+        "Beef or vegetable stock",
+        "Butter",
+        "Flour"
+      ],
+      "instructions": [
+        "Cook the fries until crisp.",
+        "Stir flour into melted butter, then whisk in stock and simmer the gravy until thick enough to coat a spoon.",
+        "Scatter cheese curds over the hot fries and spoon the warm gravy on top."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/La_Banquise_Poutine.jpg/960px-La_Banquise_Poutine.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_Banquise_Poutine.jpg",
+      "credit": "Yuri Long / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "code": "BR",
+    "country": "Brazil",
+    "region": "South America",
+    "area": null,
+    "dish": {
+      "name": "Feijoada",
+      "category": "Stews",
+      "cooking_time": 90,
+      "description": "Black beans and smoked meat make a rich stew served with rice and orange.",
+      "ingredients": [
+        "Cooked black beans",
+        "Smoked sausage",
+        "Pork shoulder",
+        "Onion and garlic",
+        "Bay leaf",
+        "Rice and orange"
+      ],
+      "instructions": [
+        "Brown the pork and sausage, then cook the onion and garlic in the same pot.",
+        "Add cooked beans, water, and bay leaf. Simmer until the pork is tender.",
+        "Mash some beans to thicken the stew. Serve with rice and orange slices."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Feijoada.JPG/960px-Feijoada.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feijoada.JPG",
+      "credit": "Chris.urs-o / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "code": "PE",
+    "country": "Peru",
+    "region": "South America",
+    "area": null,
+    "dish": {
+      "name": "Ceviche-Style Fish",
+      "category": "Seafood",
+      "cooking_time": 25,
+      "description": "A cooked-fish variation with a bright lime dressing, onion, and chili.",
+      "ingredients": [
+        "White fish",
+        "Limes",
+        "Red onion",
+        "Chili",
+        "Cilantro",
+        "Sweet potato or corn"
+      ],
+      "instructions": [
+        "Gently poach the fish until cooked through, then cool it and cut it into bite-size pieces.",
+        "Toss the fish with lime juice, thinly sliced onion, chili, and cilantro.",
+        "Serve chilled with cooked sweet potato or corn."
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ceviche_Per%C3%BA.jpg/960px-Ceviche_Per%C3%BA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceviche_Per%C3%BA.jpg",
+      "credit": "Gatodemichi / Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  }
+]

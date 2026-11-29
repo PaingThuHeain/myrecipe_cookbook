@@ -9,6 +9,8 @@ const app = express();
 app.use(cors());
 app.use(express.json({ limit: '1mb' }));
 
+require('./website')(app);
+
 // The classroom API accepts writes during local development only.
 app.use((req, res, next) => {
   if (process.env.VERCEL && ['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method)) {
@@ -54,6 +56,8 @@ function sendRecipe(res, recipe, status = 200) {
 app.get('/', (req, res) => {
   res.json({ message: 'MyRecipe API is running.' });
 });
+
+app.use('/world', require('./world'));
 
 app.get('/recipes', async (req, res) => {
   const [recipes] = await getPool().execute('SELECT * FROM recipes ORDER BY id');
